@@ -1,6 +1,8 @@
 ## Acessar o servidor
 
+```
 ssh srvmig05@192.168.1.205
+```
 
 ## Baixar atualizações
 
