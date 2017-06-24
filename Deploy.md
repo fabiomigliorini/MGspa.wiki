@@ -1,6 +1,6 @@
-# Deploy
+## Acessar o servidor
 
-Acessar o srvmig05
+ssh srvmig05@192.168.1.205
 
 ## Baixar atualizações
 
