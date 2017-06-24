@@ -1,1 +1,1 @@
-Welcome to the MGspa wiki!
+[Deploy](#Deploy)
