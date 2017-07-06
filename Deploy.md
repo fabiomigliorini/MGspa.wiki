@@ -15,6 +15,7 @@ sudo git pull origin master
 
 ```
 cd mg-vue/
+sudo npm install
 sudo npm run build
 ```
 
