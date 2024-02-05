@@ -1,43 +1,55 @@
+
 # Criar Chaves do Servidor
-`
-# php artisan passport:keys --force \
-Encryption keys generated successfully.
-`
+    $ cd /opt/www/MGspa/laravel
+    $ ./shell
+    $ php artisan passport:keys --force
+    Encryption keys generated successfully.
 
-# Criar Chave para MGspa
-`
-# php artisan passport:client \
-\
- Which user ID should the client be assigned to?:\
- > \
-\
- What should we name the client?:\
- > MGspa\
-\
- Where should we redirect the request after authorization? [https://api-mgspa-dev.mgpapelaria.com.br/auth/callback]:\
- > http://api-mgspa-dev.mgpapelaria.com.br/api/quasar/callback\
-\
-New client created successfully.\
-Client ID: 9b43915f-c853-4de3-8e4e-22fdcf1255d4\
-Client secret: 7GEKrAY5Pnyc2dx5YzAbTzG6Fg6Gpr7HAcFcKSPp\
-`
+# Criar Chave para MGspa (Quasar)
 
+    $ php artisan passport:client 
+    
+     Which user ID should the client be assigned to?:
+     > 
+    
+     What should we name the client?:
+     > MGspa
+    
+     Where should we redirect the request after authorization? [https://api-mgspa-dev.mgpapelaria.com.br/auth/callback]:
+     > http://api-mgspa-dev.mgpapelaria.com.br/api/quasar/callback
+    
+    New client created successfully.
+    Client ID: 9b43915f-c853-4de3-8e4e-22fdcf1255d4
+    Client secret: 7GEKrAY5Pnyc2dx5YzAbTzG6Fg6Gpr7HAcFcKSPp
 
-1a51115d467b:/opt/www/MGspa/laravel# php artisan passport:client
+Colocar as chaves em MGspa/laravel/.env
 
- Which user ID should the client be assigned to?:
- > 
+    SSO_CLIENT_ID_QUASAR="9b43915f-c853-4de3-8e4e-22fdcf1255d4"
+    SSO_CLIENT_SECRET_QUASAR="7GEKrAY5Pnyc2dx5YzAbTzG6Fg6Gpr7HAcFcKSPp"
 
- What should we name the client?:
- > MGsis
+# Criar Chave para MGsis (Yii)
 
- Where should we redirect the request after authorization? [https://api-mgspa-dev.mgpapelaria.com.br/auth/callback]:
- > http://sistema-dev.mgpapelaria.com.br/MGsis/index.php?r=sso/callback
+    $ php artisan passport:client
+    
+     Which user ID should the client be assigned to?:
+     > 
+    
+     What should we name the client?:
+     > MGsis
+    
+     Where should we redirect the request after authorization? [https://api-mgspa-dev.mgpapelaria.com.br/auth/callback]:
+     > http://sistema-dev.mgpapelaria.com.br/MGsis/index.php?r=sso/callback
+    
+    New client created successfully.
+    Client ID: 9b439237-8766-47bf-882a-d47c9ed571b1
+    Client secret: a93ZX4DoVEaUgabA8C7bWdzfSmw6u5rEwdzvoU7P
 
-New client created successfully.
-Client ID: 9b439237-8766-47bf-882a-d47c9ed571b1
-Client secret: a93ZX4DoVEaUgabA8C7bWdzfSmw6u5rEwdzvoU7P
+Colocar chave em MGsis/protected/.env.php 
 
+    define('SSO_CLIENT_ID', '9b439237-8766-47bf-882a-d47c9ed571b1');
+    define('SSO_CLIENT_SECRET', 'a93ZX4DoVEaUgabA8C7bWdzfSmw6u5rEwdzvoU7P');
+
+# Criar Chave para
 1a51115d467b:/opt/www/MGspa/laravel# php artisan passport:client
 
  Which user ID should the client be assigned to?:
@@ -66,4 +78,8 @@ Password grant client created successfully.
 Client ID: 9b439394-d2e5-47cd-a08e-fdb1857ceebf
 Client secret: mv5No76a9DgFkMqZv5hJTXmYadloMHiyLX535YnP
 1a51115d467b:/opt/www/MGspa/laravel# 
+
+
+
+
 
