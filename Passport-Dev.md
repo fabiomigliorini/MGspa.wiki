@@ -6,7 +6,6 @@
     Encryption keys generated successfully.
 
 # Criar Chave para MGspa (Quasar)
-
     $ php artisan passport:client 
     
      Which user ID should the client be assigned to?:
@@ -28,7 +27,6 @@ Colocar as chaves em MGspa/laravel/.env
     SSO_CLIENT_SECRET_QUASAR="7GEKrAY5Pnyc2dx5YzAbTzG6Fg6Gpr7HAcFcKSPp"
 
 # Criar Chave para MGsis (Yii)
-
     $ php artisan passport:client
     
      Which user ID should the client be assigned to?:
@@ -49,37 +47,42 @@ Colocar chave em MGsis/protected/.env.php
     define('SSO_CLIENT_ID', '9b439237-8766-47bf-882a-d47c9ed571b1');
     define('SSO_CLIENT_SECRET', 'a93ZX4DoVEaUgabA8C7bWdzfSmw6u5rEwdzvoU7P');
 
-# Criar Chave para
-1a51115d467b:/opt/www/MGspa/laravel# php artisan passport:client
+# Criar Chave para MGLara
+    $ php artisan passport:client
+    
+     Which user ID should the client be assigned to?:
+     > 
+    
+     What should we name the client?:
+     > MGLara
+    
+     Where should we redirect the request after authorization? [https://api-mgspa-dev.mgpapelaria.com.br/auth/callback]:
+     > http://sistema-dev.mgpapelaria.com.br/MGLara/callback
+    
+    New client created successfully.
+    Client ID: 9b4392d7-dee9-4d78-813e-f5c706a5550d
+    Client secret: v4qaTo9votc17Tv7cIe5cIMGFgo2NnIMNAEVVYbz
 
- Which user ID should the client be assigned to?:
- > 
+Colocar as chaves em MGLara/.env
 
- What should we name the client?:
- > MGLara
+    SSO_CLIENT_ID="9b4392d7-dee9-4d78-813e-f5c706a5550d"
+    SSO_CLIENT_SECRET="v4qaTo9votc17Tv7cIe5cIMGFgo2NnIMNAEVVYbz"
 
- Where should we redirect the request after authorization? [https://api-mgspa-dev.mgpapelaria.com.br/auth/callback]:
- > http://sistema-dev.mgpapelaria.com.br/MGLara/callback
+# Criar Chave para Negocios
+    $ php artisan passport:client --password
+    
+     What should we name the password grant client? [MGspa Password Grant Client]:
+     > Negocios
+    
+     Which user provider should this client use to retrieve users? [users]:
+      [0] users
+     > 
+    
+    Password grant client created successfully.
+    Client ID: 9b439394-d2e5-47cd-a08e-fdb1857ceebf
+    Client secret: mv5No76a9DgFkMqZv5hJTXmYadloMHiyLX535YnP
 
-New client created successfully.
-Client ID: 9b4392d7-dee9-4d78-813e-f5c706a5550d
-Client secret: v4qaTo9votc17Tv7cIe5cIMGFgo2NnIMNAEVVYbz
+Colocar as chaves em MGspa/negocios/.env
 
-1a51115d467b:/opt/www/MGspa/laravel# php artisan passport:client --password
-
- What should we name the password grant client? [MGspa Password Grant Client]:
- > Negocios
-
- Which user provider should this client use to retrieve users? [users]:
-  [0] users
- > 
-
-Password grant client created successfully.
-Client ID: 9b439394-d2e5-47cd-a08e-fdb1857ceebf
-Client secret: mv5No76a9DgFkMqZv5hJTXmYadloMHiyLX535YnP
-1a51115d467b:/opt/www/MGspa/laravel# 
-
-
-
-
-
+    CLIENT_ID=9b439394-d2e5-47cd-a08e-fdb1857ceebf
+    CLIENT_SECRET=mv5No76a9DgFkMqZv5hJTXmYadloMHiyLX535YnP
