@@ -1,6 +1,7 @@
-
-`1a51115d467b:/opt/www/MGspa/laravel# php artisan passport:keys --force
-Encryption keys generated successfully.`
+<code>
+1a51115d467b:/opt/www/MGspa/laravel# php artisan passport:keys --force
+Encryption keys generated successfully.
+</code>
 
 1a51115d467b:/opt/www/MGspa/laravel# php artisan passport:client
 
