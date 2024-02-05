@@ -1,11 +1,11 @@
 # Criar Chaves do Servidor
-<code>
+`
 # php artisan passport:keys --force \
 Encryption keys generated successfully.
-</code>
+`
 
 # Criar Chave para MGspa
-<code>
+`
 # php artisan passport:client \
 \
  Which user ID should the client be assigned to?:\
@@ -20,7 +20,9 @@ Encryption keys generated successfully.
 New client created successfully.\
 Client ID: 9b43915f-c853-4de3-8e4e-22fdcf1255d4\
 Client secret: 7GEKrAY5Pnyc2dx5YzAbTzG6Fg6Gpr7HAcFcKSPp\
-</code>
+`
+
+
 1a51115d467b:/opt/www/MGspa/laravel# php artisan passport:client
 
  Which user ID should the client be assigned to?:
