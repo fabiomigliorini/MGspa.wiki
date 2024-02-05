@@ -1,0 +1,63 @@
+
+`1a51115d467b:/opt/www/MGspa/laravel# php artisan passport:keys --force`
+`Encryption keys generated successfully.`
+
+1a51115d467b:/opt/www/MGspa/laravel# php artisan passport:client
+
+ Which user ID should the client be assigned to?:
+ > 
+
+ What should we name the client?:
+ > MGspa
+
+ Where should we redirect the request after authorization? [https://api-mgspa-dev.mgpapelaria.com.br/auth/callback]:
+ > http://api-mgspa-dev.mgpapelaria.com.br/api/quasar/callback
+
+New client created successfully.
+Client ID: 9b43915f-c853-4de3-8e4e-22fdcf1255d4
+Client secret: 7GEKrAY5Pnyc2dx5YzAbTzG6Fg6Gpr7HAcFcKSPp
+
+1a51115d467b:/opt/www/MGspa/laravel# php artisan passport:client
+
+ Which user ID should the client be assigned to?:
+ > 
+
+ What should we name the client?:
+ > MGsis
+
+ Where should we redirect the request after authorization? [https://api-mgspa-dev.mgpapelaria.com.br/auth/callback]:
+ > http://sistema-dev.mgpapelaria.com.br/MGsis/index.php?r=sso/callback
+
+New client created successfully.
+Client ID: 9b439237-8766-47bf-882a-d47c9ed571b1
+Client secret: a93ZX4DoVEaUgabA8C7bWdzfSmw6u5rEwdzvoU7P
+
+1a51115d467b:/opt/www/MGspa/laravel# php artisan passport:client
+
+ Which user ID should the client be assigned to?:
+ > 
+
+ What should we name the client?:
+ > MGLara
+
+ Where should we redirect the request after authorization? [https://api-mgspa-dev.mgpapelaria.com.br/auth/callback]:
+ > http://sistema-dev.mgpapelaria.com.br/MGLara/callback
+
+New client created successfully.
+Client ID: 9b4392d7-dee9-4d78-813e-f5c706a5550d
+Client secret: v4qaTo9votc17Tv7cIe5cIMGFgo2NnIMNAEVVYbz
+
+1a51115d467b:/opt/www/MGspa/laravel# php artisan passport:client --password
+
+ What should we name the password grant client? [MGspa Password Grant Client]:
+ > Negocios
+
+ Which user provider should this client use to retrieve users? [users]:
+  [0] users
+ > 
+
+Password grant client created successfully.
+Client ID: 9b439394-d2e5-47cd-a08e-fdb1857ceebf
+Client secret: mv5No76a9DgFkMqZv5hJTXmYadloMHiyLX535YnP
+1a51115d467b:/opt/www/MGspa/laravel# 
+
