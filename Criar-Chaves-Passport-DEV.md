@@ -44,8 +44,8 @@ Colocar as chaves em MGspa/laravel/.env
 
 Colocar chave em MGsis/protected/.env.php 
 
-    define('SSO_CLIENT_ID', '9b439237-8766-47bf-882a-d47c9ed571b1');
-    define('SSO_CLIENT_SECRET', 'a93ZX4DoVEaUgabA8C7bWdzfSmw6u5rEwdzvoU7P');
+    ./mudar_env.sh /opt/www/MGsis/protected/.env.php SSO_CLIENT_ID 9f9e6188-32e4-4828-872c-67e4962de28b
+    ./mudar_env.sh /opt/www/MGsis/protected/.env.php SSO_CLIENT_SECRET aSwydyW7RmZuotyaQhTn9iQjuIwjRtRYUF7OmfhH
 
 # Criar Chave para MGLara
     $ php artisan passport:client
