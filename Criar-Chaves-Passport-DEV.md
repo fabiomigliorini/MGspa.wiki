@@ -23,8 +23,8 @@
 
 Colocar as chaves em MGspa/laravel/.env
 
-    SSO_CLIENT_ID_QUASAR="9b43915f-c853-4de3-8e4e-22fdcf1255d4"
-    SSO_CLIENT_SECRET_QUASAR="7GEKrAY5Pnyc2dx5YzAbTzG6Fg6Gpr7HAcFcKSPp"
+    sh mudar_env.sh /opt/www/MGspa/laravel/.env SSO_CLIENT_ID_QUASAR 9f9e5cbd-0e48-448d-b622-deed05958d22 
+    sh mudar_env.sh /opt/www/MGspa/laravel/.env SSO_CLIENT_SECRET_QUASAR P1XWdtwFLmiSazUgfvJCgrc7XnewbHcMgaxZS5Nc
 
 # Criar Chave para MGsis (Yii)
     $ php artisan passport:client
