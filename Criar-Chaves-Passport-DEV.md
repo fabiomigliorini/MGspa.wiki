@@ -85,5 +85,8 @@ Colocar as chaves em MGLara/.env
 
 Colocar as chaves em MGspa/negocios/.env
 
-    CLIENT_ID=9b439394-d2e5-47cd-a08e-fdb1857ceebf
-    CLIENT_SECRET=mv5No76a9DgFkMqZv5hJTXmYadloMHiyLX535YnP
+    ./mudar_env.sh /opt/www/MGspa/negocios/.env CLIENT_ID 9f9e652e-1b97-4f0e-b460-0d202cbecb58
+    ./mudar_env.sh /opt/www/MGspa/negocios/.env CLIENT_SECRET zkgVW45Al2042f60lwunIhwhEJVTyLd2wVmnYu9l
+    grep CLIENT /opt/www/MGspa/negocios/.env
+
+
