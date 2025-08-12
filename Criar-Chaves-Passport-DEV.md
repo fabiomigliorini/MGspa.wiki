@@ -65,8 +65,9 @@ Colocar chave em MGsis/protected/.env.php
 
 Colocar as chaves em MGLara/.env
 
-    SSO_CLIENT_ID="9b4392d7-dee9-4d78-813e-f5c706a5550d"
-    SSO_CLIENT_SECRET="v4qaTo9votc17Tv7cIe5cIMGFgo2NnIMNAEVVYbz"
+    ./mudar_env.sh /opt/www/MGLara/.env SSO_CLIENT_ID 9f9e640d-5631-4a46-a30f-df3db2aafefc
+    ./mudar_env.sh /opt/www/MGLara/.env SSO_CLIENT_SECRET EvYlXG1UU9RQf6AKyG4A3ptJnP0wzFPb1NY028m3
+    grep SSO /opt/www/MGLara/.env
 
 # Criar Chave para Negocios
     $ php artisan passport:client --password
